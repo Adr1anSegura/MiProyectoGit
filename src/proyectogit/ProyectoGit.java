@@ -14,6 +14,8 @@ public class ProyectoGit {
          int suma = a + b;
 
         System.out.println("La suma de " + a + " + " + b + " es: " + suma);
+        
+        System.out.println("Programa terminado.");
     }
     
 }
