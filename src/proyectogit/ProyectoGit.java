@@ -18,6 +18,8 @@ public class ProyectoGit {
         System.out.println("Programa terminado.");
         
         System.out.println("Esta es mi primera actualización para GitHub.");
+        
+        System.out.println("Esta es mi segunda actualización para GitHub.");
     }
     
 }
