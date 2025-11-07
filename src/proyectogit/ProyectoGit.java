@@ -16,6 +16,8 @@ public class ProyectoGit {
         System.out.println("La suma de " + a + " + " + b + " es: " + suma);
         
         System.out.println("Programa terminado.");
+        
+        System.out.println("Esta es mi primera actualización para GitHub.");
     }
     
 }
